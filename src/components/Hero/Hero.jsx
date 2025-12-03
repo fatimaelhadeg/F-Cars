@@ -5,7 +5,7 @@ import pause_icon from '../../assets/pause_icon.png'
 const Hero = ({ herodata, setHeroCount, heroCount, setPlayStatus,playStatus }) => {
 
     return (
-
+//f-cars-psi.vercel.app
         <div className='hero'>
             <div className="hero-text">
                 <p>{herodata.text1}</p>
