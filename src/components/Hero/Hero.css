@@ -1,0 +1,65 @@
+.hero{
+    margin:0px 120px;
+    margin-top:10px;
+
+}
+.hero-text{
+    color:#fff;
+    font-size:80px;
+    font-weight:300;
+    line-height:60px;
+
+}
+.hero-explore {
+    display:flex;
+    align-items:center;
+    gap:40px;
+    width:fit-content;
+    margin-top:10px ;
+    padding:2px 1px;
+    padding-left:13px;
+    border-radius:50px;
+    background-color:white;
+    cursor:pointer;
+
+}
+.hero-explore p{
+    color:#292929;
+    font-size:20px;
+    font-weight:500;
+
+}
+.hero-dot-play{
+    margin-top:0px;
+    display:flex;
+    justify-content: space-between;
+
+}
+.hero-dots{
+    display:flex;
+    align-items: center;
+    gap:23px;
+    list-style:none;
+}
+.hero-dot{
+    width:10px;
+    height:10px;
+    background:#fff;
+    border-radius:7.5px;
+    cursor:pointer;
+
+}
+.hero-dot.orange{
+    background: orangered;
+}
+.hero-play{
+    display:flex;
+    align-items: center;
+    gap: 10px;
+
+}
+.hero-pay p{
+    color:#fff;
+    font-size:19px;
+}
+
